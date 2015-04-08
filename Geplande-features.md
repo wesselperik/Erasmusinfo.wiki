@@ -1,7 +1,5 @@
 # Erasmusinfo Android App
 
-### Geplande features
-
 Hier een lijst van geplande features die in de toekomst in de app geïntergreerd worden:
 
 * Webviews verwijderen, omzetten naar JSON voor betere layout
