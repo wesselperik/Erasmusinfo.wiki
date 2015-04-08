@@ -1,7 +1,5 @@
 # Erasmusinfo Android App
 
-### Bijdragen aan deze app
-
 Wil je bijdragen aan deze app? Je bent vrij om dit te doen, deze app is ook vrijwillig gemaakt dus hulp kunnen we altijd gebruiken!
 
 Fork deze repo, maak je wijzigingen en creëer een Pull request zodat ik deze kan samenvoegen als je bijdrage voldoet.
